@@ -154,6 +154,10 @@ let IntroVideo = styled.div`
     margin: 0 10px;
     background: rgba(0, 0, 0, 0.1);
 
+    @media(min-width: 990px) {
+      width: calc(50% - 20px);
+    }
+
     @media(max-width: 989px) {
       margin: 0 20px
     }
@@ -367,7 +371,7 @@ function MyApp({ Component, pageProps, router }) {
             {/* <MobileHeaderSpacer>
               <Header data={pageProps.data?.menuData} />
             </MobileHeaderSpacer> */}
-            <HomeSlider allProjects={pageProps.data?.allProjectsData} />
+            <HomeSlider allProjects={pageProps.data?.homeData?.projects} />
             <Footer>
               <div>{pageProps.data?.footerData.text}</div>
               <div>
