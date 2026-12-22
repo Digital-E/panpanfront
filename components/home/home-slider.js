@@ -389,15 +389,15 @@ let gridArray = [];
   useEffect(() => {
     let allProjectsMultiply = allProjects;
 
+    gridIndex = 0;
 
     allGridDispositions.forEach(itemOne => {
-      gridIndex = 0;
       gridArray = [];
 
       itemOne.forEach(itemTwo => {
         if(itemTwo === true) {
-          gridIndex += 1;
           gridArray.push(gridIndex < allProjectsMultiply.length ? allProjectsMultiply[gridIndex] : null)
+          gridIndex += 1;
         } else {
             gridArray.push(null)
         }
